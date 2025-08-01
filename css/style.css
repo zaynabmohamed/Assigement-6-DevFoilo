@@ -1,0 +1,126 @@
+.main {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6)),
+    url(../image/photo-1450133064473-71024230f91b.jpeg);
+  background-size: cover;
+  position: sticky;
+}
+.img-left img {
+  width: 200px;
+  height: 200px;
+}
+.btn {
+  border: 7px solid blue;
+  color: black;
+  border-radius: 50%;
+  width: 25%;
+  padding: 10px;
+  margin: 10px;
+}
+.links::before {
+  content: "";
+  position: absolute;
+  width: 40px;
+  height: 5px;
+  border-bottom: 10px;
+  background-color: blue;
+}
+.About-Me .links::before {
+  content: "";
+  position: absolute;
+  width: 100px;
+  height: 3px;
+  border-bottom: 10px;
+  background-color: blue;
+}
+.text-contact .links::before {
+  content: "";
+  position: absolute;
+  width: 100px;
+  height: 3px;
+  border-bottom: 10px;
+  background-color: blue;
+}
+.get .links::before {
+  content: "";
+  position: absolute;
+  width: 100px;
+  height: 3px;
+  border-bottom: 10px;
+  background-color: blue;
+}
+.counter{
+  background-image:linear-gradient(rgba(0, 0, 255, 0.5), rgba(0, 0, 255, 0.5)),
+    url(../image/counters-bg\ \(1\).jpg);
+  background-size:cover;
+  background-attachment:fixed;
+  background-repeat: no-repeat;
+}
+.box-counter i {
+  color: white;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  padding: 10px;
+  padding-top: 20px;
+  margin: 10px;
+  border: 7px solid white;
+}
+.item img {
+  overflow: hidden;
+  width: 100%;
+  transition: transform 1s;
+}
+.card {
+  overflow: hidden;
+  transition: transform 1s;
+}
+.card:hover img {
+  transform: scale(1.100);
+}
+.carousel {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-image: linear-gradient(rgba(0, 0, 255, 0.5), rgba(0, 0, 255, 0.5)),
+    url(../image/overlay-bg.jpg);
+}
+.carousel-inner img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+.carousel-indicators button {
+  width: 10px !important;
+  height: 10px !important;
+  border-radius: 50%;
+}
+.img-blog img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+.img-blog:hover p {
+  color: rgb(44, 44, 207);
+  cursor: pointer;
+}
+.img-item .text {
+  background-color: red;
+  position:relative;
+   margin: auto;
+}
+.list-icon ul {
+  list-style: none;
+}
+.icon li {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 5px solid blue;
+}
+.contact {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-image: linear-gradient(rgba(0, 0, 255, 0.5), rgba(0, 0, 255, 0.5)),
+    url(../image/overlay-bg.jpg);
+}
